@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_md">
+
+    <TextView
+        android:id="@+id/tv_total_time_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/home_screen_time_today"
+        android:textSize="@dimen/text_size_body"
+        android:textColor="@color/text_secondary" />
+
+    <TextView
+        android:id="@+id/tv_total_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="0m"
+        android:textSize="@dimen/text_size_display"
+        android:textStyle="bold"
+        android:textColor="@color/primary" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="@dimen/spacing_lg"
+        android:background="@color/surface_variant" />
+
+    <TextView
+        android:id="@+id/tv_scan_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/home_face_scans_today"
+        android:textSize="@dimen/text_size_body"
+        android:textColor="@color/text_secondary" />
+
+    <TextView
+        android:id="@+id/tv_scan_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        android:text="0"
+        android:textSize="@dimen/text_size_display"
+        android:textStyle="bold"
+        android:textColor="@color/primary" />
+
+</LinearLayout>

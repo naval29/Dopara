@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/spacing_md"
+    android:gravity="center_vertical"
+    android:background="@color/surface">
+
+    <TextView
+        android:id="@+id/tv_permission_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textSize="@dimen/text_size_subtitle"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary" />
+
+    <TextView
+        android:id="@+id/tv_permission_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/spacing_sm"
+        android:textSize="@dimen/text_size_caption"
+        android:textColor="@color/text_hint" />
+
+    <Button
+        android:id="@+id/btn_permission_enable"
+        style="@style/Widget.Dopara.Button.Outlined"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:text="@string/permissions_enable"
+        android:textSize="@dimen/text_size_caption" />
+
+    <TextView
+        android:id="@+id/tv_permission_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone" />
+
+</LinearLayout>

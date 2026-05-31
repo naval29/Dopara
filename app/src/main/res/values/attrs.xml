@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Custom CircularTimerView attributes -->
+    <declare-styleable name="CircularTimerView">
+        <attr name="timerProgress" format="float" />
+        <attr name="timerColor" format="color" />
+        <attr name="timerStrokeWidth" format="dimension" />
+        <attr name="timerTextSize" format="dimension" />
+        <attr name="timerBgColor" format="color" />
+    </declare-styleable>
+
+    <!-- Custom FaceOverlayView attributes -->
+    <declare-styleable name="FaceOverlayView">
+        <attr name="overlayColor" format="color" />
+        <attr name="ovalStrokeColor" format="color" />
+        <attr name="ovalStrokeWidth" format="dimension" />
+        <attr name="statusText" format="string" />
+    </declare-styleable>
+
+    <!-- Custom QuickStatsCard attributes -->
+    <declare-styleable name="QuickStatsCard">
+        <attr name="cardTitle" format="string" />
+        <attr name="cardValue" format="string" />
+        <attr name="cardIcon" format="reference" />
+    </declare-styleable>
+
+    <!-- Shared attributes -->
+    <attr name="timerProgress" format="float" />
+    <attr name="timerColor" format="color" />
+    <attr name="timerStrokeWidth" format="dimension" />
+    <attr name="timerTextSize" format="dimension" />
+    <attr name="timerBgColor" format="color" />
+    <attr name="overlayColor" format="color" />
+    <attr name="ovalStrokeColor" format="color" />
+    <attr name="ovalStrokeWidth" format="dimension" />
+    <attr name="statusText" format="string" />
+    <attr name="cardTitle" format="string" />
+    <attr name="cardValue" format="string" />
+    <attr name="cardIcon" format="reference" />
+</resources>
